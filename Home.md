@@ -1,2 +1,3 @@
-Welcome to the ZhiLu wiki!
+## Welcome to the ZhiLu wiki!
+
 test
